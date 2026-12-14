@@ -62,12 +62,10 @@ st.write(
     "for different bits-per-symbol values."
 )
 
-# Generate baud rate values from 0 to 5000
 baud_rates = np.linspace(0, 5000, 100)
 
 fig, ax = plt.subplots()
 
-# Plot bit rate for bits per symbol from 1 to 8
 for bps in range(1, 9):
     bit_rates = baud_rates * bps
 
